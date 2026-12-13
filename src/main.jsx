@@ -31,7 +31,7 @@ function Rating() {
 
 function Brand() {
   return <a className="brand" href="#inicio" aria-label="SS Vidros e Esquadrias — Início">
-    <img src="./imagens/logo.webp" alt="SS Vidros & Esquadrias" width="420" height="280"/>
+    <img src="./public/imagens/logo.webp" alt="SS Vidros & Esquadrias" width="420" height="280"/>
   </a>
 }
 

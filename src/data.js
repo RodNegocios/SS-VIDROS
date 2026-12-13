@@ -4,7 +4,7 @@ export const sections = [
 ]
 
 function photo(id, title, alt) {
-  return { id, title, alt, image: `./imagens/${id}-640.webp`, full: `./imagens/${id}.webp` }
+  return { id, title, alt, image: `./public/imagens/${id}-640.webp`, full: `./public/imagens/${id}.webp` }
 }
 
 export const projects = [
