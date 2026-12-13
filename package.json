@@ -1,0 +1,26 @@
+{
+  "name": "ss-vidros",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "playwright test",
+    "hostinger": "npm run build && cd dist && chmod -R a+rX . && zip -q -r -FS ../hostinger.zip ."
+  },
+  "dependencies": {
+    "@fontsource-variable/inter": "^5.3.2",
+    "@fontsource-variable/manrope": "^5.3.2",
+    "lucide-react": "^1.91.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "@playwright/test": "^1.66.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "vite": "^8.4.2"
+  }
+}
